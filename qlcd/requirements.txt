@@ -1,0 +1,7 @@
+numpy
+scipy
+pandas
+PyQt5
+matplotlib
+networkx
+reportlab
